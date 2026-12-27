@@ -1,0 +1,1 @@
+"""COIN community detection."""
