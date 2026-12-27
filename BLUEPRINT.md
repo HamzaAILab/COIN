@@ -1,0 +1,8 @@
+# COIN methodology
+
+
+
+1. The reflexive context has closed neighborhoods as rows. A set A equals its common closed neighborhood exactly when it is a maximal clique. Every member must touch all others and no outside vertex may touch them all. Pivoted Bron–Kerbosch therefore enumerates the required concepts directly without the rest of the lattice.
+2. Equation 2 is evaluated exactly by default. A subset contributes if no external node is adjacent to all of it. For a complete network the empty subset also contributes, giving 1. Equation 4 gives the usual isolated component value when other vertices exist. Exact enumeration is exponential and guarded above size 22 for nonisolated cliques. Use --samples 4096 for larger cliques. The optional Halton estimator uses one dimension per node with threshold 0.5. It is an independent low-discrepancy option. The preprint does not specify a complete sampler configuration. Structural isolation and exact size-two checks keep sampling error out of the decisions.
+3. Cut only two-node concepts of stability 0.25. Keep larger concepts even at 0.25, as in Figure 3. Repeatedly merge the first eligible pair sharing at least min(size A, size B) − 1 vertices, then re-sort and restart. Default ordering is numeric for decimal IDs and lexical otherwise. The largest option sorts by decreasing size first. The paper does not specify ties. Different orders may yield different covers.
+4. Arithmetic normalized mutual information uses a full disjoint partition and matching labels. JSON null means missing labels or a cover that fails this condition. No label-guided corrections are applied.

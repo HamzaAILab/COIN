@@ -1,0 +1,3 @@
+# COIN requires Python 3.10 or newer.
+# The detector, dashboard builder and tests use only the Python standard library.
+# No third-party packages are required.

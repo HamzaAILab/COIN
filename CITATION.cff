@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the COIN preprint when using this reconstruction."
+title: "COIN — COncept INterestingness"
+authors:
+  - name: Hamza AI Lab
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ibrahim
+      given-names: Mohamed-Hamza
+    - family-names: Missaoui
+      given-names: Rokia
+    - family-names: Messaoudi
+      given-names: Abir
+  title: "Detecting Local Community Structures in Social Networks Using Concept Interestingness"
+  journal: "arXiv preprint arXiv:1902.03109"
+  year: 2019
+  url: "https://arxiv.org/abs/1902.03109v1"
